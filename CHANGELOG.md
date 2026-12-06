@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.7.0]
+
+* Add Swift Package Manager support for iOS (CocoaPods remains supported)
+* Raise minimum iOS version to 13.0
+
 ## [0.6.0]
 
 * Fix AGP 8 issues, add namespace and bump compilesdk to 34
